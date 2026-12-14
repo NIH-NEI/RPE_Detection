@@ -1,21 +1,11 @@
 # RPE Detection
 #### A software package for identifying retinal pigment epithelial (RPE) cells in adaptive optics images, using spatially aware dense-LinkNet based regression machine learning model and manual editing.
 
-*If any portion of this code is used, please cite the following paper in your publication:*
+If any portion of this code is used, please cite the following paper in your publication:
 
-### BibTeX
+Vineeta Das, Tao Liu, Andrei Volkov, Jianfei Liu, Joanne Li, Nancy Aguilera and Johnny Tam, "Open-Source Software Suite for Cell Detection and Segmentation in Adaptive Optics Retinal Imaging." Translational Vision Science & Technology 15.8 (2026): 22-22.
 
-	@ARTICLE{9122548,
-		author={Liu, Jianfei and Han, Yoo-Jean and Liu, Tao and Aguilera, Nancy and Tam, Johnny},
-		journal={IEEE Journal of Biomedical and Health Informatics},
-		title={Spatially Aware Dense-LinkNet Based Regression Improves Fluorescent Cell Detection in Adaptive Optics Ophthalmic Images},
-		year={2020},
-		volume={24},
-		number={12},
-		pages={3520-3528},
-		doi={10.1109/JBHI.2020.3004271}}
-
----------------
+Jianfei Liu, Christine Chen, Nancy Aguilera, Catherine Cukras, Robert B. Hufnagel, Wadih M. Zein, Tao Liu, and Johnny Tam, "Active cell appearance model induced generative adversarial networks for annotation-efficient cell segmentation and identification on adaptive optics retinal images." IEEE Transactions on Medical Imaging 40.10 (2021): 2820-2831.
 
 ## Getting Started
 
